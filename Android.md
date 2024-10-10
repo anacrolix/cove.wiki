@@ -2,4 +2,4 @@ You can use cove on Android by either accessing a cove instance running on anoth
 
 <img src="screenshots/apk-running.png" width=240>
 
-<img src="screenshots/android-localhost.png" width=240>
+<img src="screenshots/android-localhost.png" width=360>
