@@ -8,6 +8,7 @@
 * Better error dialog support.
 * Docker releases available.
 * Moved documentation to GitHub wiki for now.
+* Remove old search logic that introduces an extra large delay to search.
 
 ## v0.4.10
 
