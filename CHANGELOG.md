@@ -1,8 +1,13 @@
 # Changelog
 
-## Unreleased
+## v0.5.0
 
 * Lower Android SDK version to 21.
+* Massive refactor of search DB implementation. This will likely cause issues with existing search cache files, you can delete them and they will be regenerated.
+* Some fixes to alert dialogs on some platforms.
+* Better error dialog support.
+* Docker releases available.
+* Moved documentation to GitHub wiki for now.
 
 ## v0.4.10
 
