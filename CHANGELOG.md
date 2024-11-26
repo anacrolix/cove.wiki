@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.5.1
+* Fix failure to initialize new installations on Windows.
+
 ## v0.5.0
 
 * Lower Android SDK version to 21.
