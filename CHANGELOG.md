@@ -1,5 +1,9 @@
 # Changelog
 
+## Upcoming
+
+* Fixes to bad Docker tags. Fixes reported issue https://github.com/anacrolix/cove/issues/38.
+
 ## v0.5.1
 * Fix failure to initialize new installations on Windows.
 
