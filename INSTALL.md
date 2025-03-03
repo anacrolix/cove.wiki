@@ -19,6 +19,8 @@ cove is in the Arch User Repository (AUR) and installable
 
     $ yay -S cove
 
+If you have any issues, use Homebrew on Linux instead (linuxbrew).
+
 ## Release asset
 
 Download the release asset that matches your OS and CPU architecture from https://github.com/anacrolix/cove/releases.
