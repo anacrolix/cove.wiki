@@ -53,6 +53,10 @@ Run the executable `cove` from the release asset. On macOS you may get an error 
 
 It is recommend to install ffmpeg for transcoding and metadata extraction. ffmpeg is not currently available for Android.
 
+### nscd
+
+On Debian 12, probably most Linux systems and possibly on Android, with static builds of ffmpeg, I have found it necessary to install `nscd` for ffprobe (and probably ffmpeg) to resolve DNS.
+
 ### Windows
 
 Download the `cove-$VERSION-windows-ffmpeg-$VERSION.zip` asset and extract it to the same directory as you did for the main cove release files. If you have done this already for a previous release, it's not necessary to do it again unless the `cove-windows-ffmpeg.zip` version has changed.
