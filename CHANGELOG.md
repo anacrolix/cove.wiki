@@ -2,6 +2,7 @@
 
 ## Upcoming
 
+* Improve network host enumeration for running on VPNs like Tailscale.
 * Fixes to bad Docker tags. Fixes reported issue https://github.com/anacrolix/cove/issues/38.
 
 ## v0.5.1
