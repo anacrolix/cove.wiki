@@ -30,7 +30,7 @@ Download the release asset that matches your OS and CPU architecture from https:
 
 ## Docker
 
-See https://hub.docker.com/r/anacrolix/cove.
+See the [Docker](Docker) page.
 
 
 
